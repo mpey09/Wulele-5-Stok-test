@@ -1,6 +1,7 @@
 {
   "project_info": {
     "project_number": "496790280293",
+    "firebase_url": "https://gen-lang-client-0118638794-default-rtdb.firebaseio.com",
     "project_id": "gen-lang-client-0118638794",
     "storage_bucket": "gen-lang-client-0118638794.firebasestorage.app"
   },
@@ -13,6 +14,14 @@
         }
       },
       "oauth_client": [
+        {
+          "client_id": "496790280293-dp158irug7jd92hka0n4bmdt0husek1b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.wulelestock.kxmpzr",
+            "certificate_hash": "e0376355a8f302b86dd59dd05c119a311cf9ed55"
+          }
+        },
         {
           "client_id": "496790280293-flentfroj9m5jjop5nbls8iq1mm5rgcg.apps.googleusercontent.com",
           "client_type": 1,
